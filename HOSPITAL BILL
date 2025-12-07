@@ -1,0 +1,34 @@
+<h2>➤ Add / Edit Patient Bill</h2>
+
+<input type="hidden" id="editIndex">
+
+<input type="text" id="pname" placeholder="Patient Name">
+<input type="number" id="age" placeholder="Age">
+<input type="text" id="disease" placeholder="Disease / Reason">
+<input type="text" id="refdoc" placeholder="Referring Doctor">
+<input type="date" id="admitdate" placeholder="Admit Date">
+<input type="date" id="dischargedate" placeholder="Discharge Date">
+<input type="number" id="bill" placeholder="Bill Amount (₹)">
+
+<button onclick="saveBill()">Save Bill</button>
+
+<h2>➤ All Bills</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Patient Name</th>
+            <th>Age</th>
+            <th>Disease</th>
+            <th>Ref Doctor</th>
+            <th>Admit Date</th>
+            <th>Discharge Date</th>
+            <th>Bill (₹)</th>
+            <th class="actions">Actions</th>
+        </tr>
+    </thead>
+    <tbody id="billTable"></tbody>
+</table>
+
+<h2>Total Amount: ₹ <span id="totalAmount">0</span></h2>
+
+<button onclick="printBills()">Print Bills</button>
